@@ -1,0 +1,87 @@
+assets/bendy/images/Cutouts/BendyCutouts.png 3
+assets/bendy/images/Ded.png 2
+assets/bendy/images/Fyre.png 2
+assets/bendy/images/HorrorVision.png 3
+assets/bendy/images/SammyS.png 2
+assets/bendy/images/dark/Fuck_the_hallway_but_Dark.png 3
+assets/bendy/images/dark/Trans.png 3
+assets/bendy/images/first/Light(Add-Blend).png 3
+assets/bendy/images/jumpscares/DontmindmeImmajustwalkby.png 3
+assets/bendy/images/jumpscares/PiperJumpscare.png 3
+assets/bendy/images/run/Fuck_the_hallway.png 3
+assets/bendy/images/third/InkRain.png 3
+assets/bendy/images/third/Piper.png 2
+assets/bendy/images/third/PiperDespair.png 2
+assets/bendy/images/third/Striker.png 2
+assets/bendy/images/third/StrikerDespair.png 2
+assets/cup/images/CUpheqdshid.png 3
+assets/cup/images/Grainshit.png 2
+assets/cup/images/NMClight.png 2
+assets/cup/images/angry/NewRAINLayer01.png 2
+assets/cup/images/angry/NewRainLayer02.png 2
+assets/cup/images/bull/Cuphead Hadoken.png 3
+assets/cup/images/bull/NMcupheadAttacks.png 2
+assets/cup/images/ready_wallop.png 2
+assets/cup/images/the_thing2.0.png 2
+assets/hiddenContent/images/BG.png 3
+assets/hiddenContent/images/characters/Saness.png 3
+assets/hiddenContent/images/goose.png 2
+assets/images/gamejolt/BF.png 2
+assets/images/instructions/Tutorialanim.png 2
+assets/images/story mode/Bendy_Gaming.png 3
+assets/images/story mode/SansStorymodeMenu.png 3
+assets/images/title/Bg.png 2
+assets/images/title/Logo.png 2
+assets/sans/images/Cardodge.png 2
+assets/sans/images/DodgeMechs.png 2
+assets/sans/images/DodgeMechsBS-Shader.png 2
+assets/sans/images/Gaster_blasterss.png 3
+assets/sans/images/Nightmare Sans Stage.png 3
+assets/sans/images/Sans_Shit_NM.png 2
+assets/sans/images/Sans_Text_box.png 2
+assets/shared/images/Warning.png 2
+assets/shared/images/bonusSongs/Fisher.png 3
+assets/shared/images/bonusSongs/NightmareJumpscares01.png 3
+assets/shared/images/bonusSongs/NightmareJumpscares02.png 3
+assets/shared/images/bonusSongs/NightmareJumpscares03.png 3
+assets/shared/images/bonusSongs/That Annoying Bitch.png 2
+assets/shared/images/bonusSongs/static.png 2
+assets/shared/images/characters/BF-BS-shader.png 3
+assets/shared/images/characters/BF_FINAL.png 2
+assets/shared/images/characters/BOYFRIEND.png 3
+assets/shared/images/characters/BendyDAgames.png 3
+assets/shared/images/characters/Bendy_remastered.png 3
+assets/shared/images/characters/Bendy_run_Remastered.png 3
+assets/shared/images/characters/BoyFriend_3rdPhase.png 3
+assets/shared/images/characters/BoyFriend_Assets_CHRISTMAS_VARIANT.png 2
+assets/shared/images/characters/BoyFriend_BendyShade.png 3
+assets/shared/images/characters/BoyFriend_CRshader.png 3
+assets/shared/images/characters/BoyFriend_Cuphead.png 3
+assets/shared/images/characters/BoyFriend_DA.png 3
+assets/shared/images/characters/BoyFriend_NM.png 3
+assets/shared/images/characters/BoyFriend_NM_Bendy.png 2
+assets/shared/images/characters/BoyFriend_Rain.png 3
+assets/shared/images/characters/BoyFriend_Sammy.png 3
+assets/shared/images/characters/BoyFriend_SansWT.png 3
+assets/shared/images/characters/Chara.png 3
+assets/shared/images/characters/CharaUT.png 2
+assets/shared/images/characters/Cuphead Pissed.png 2
+assets/shared/images/characters/Cuphead_Remastered.png 2
+assets/shared/images/characters/DADDY_DEAREST.png 2
+assets/shared/images/characters/DeathSans002.png 3
+assets/shared/images/characters/Devil.png 3
+assets/shared/images/characters/Devil_Intro.png 3
+assets/shared/images/characters/Mugman Fucking dies.png 2
+assets/shared/images/characters/NMB.png 3
+assets/shared/images/characters/NM_run_BF.png 2
+assets/shared/images/characters/Nightmare_Cuphead.png 3
+assets/shared/images/characters/Papyrus.png 3
+assets/shared/images/characters/SammyRemastered.png 3
+assets/shared/images/characters/Sans.png 3
+assets/shared/images/characters/SansWF.png 2
+assets/shared/images/characters/Sans_Brrrr.png 3
+assets/shared/images/characters/Sans_Phase_3.png 3
+assets/shared/images/characters/Sans_but_Rip_colors.png 3
+assets/shared/images/characters/UT BF.png 2
+assets/shared/images/characters/dark/Bendy_run_Remastered.png 3
+assets/shared/images/characters/dark/NM-run-BF-Dark.png 2
